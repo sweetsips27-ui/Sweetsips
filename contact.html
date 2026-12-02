@@ -1,4 +1,32 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Contact Fondue Candle Co."><title>Contact — Fondue</title><link rel="stylesheet" href="style.css"></head><body>
-<header class="wrap topbar"><a class="logo" href="index.html">fondue<span>.</span></a><nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="product.html">Shop</a><a class="active" href="contact.html">Contact</a></nav><button class="cart-trigger" data-cart-open aria-label="Open shopping cart">Cart <span class="cart-count" data-cart-count>0</span></button></header>
-<main class="wrap contact-page"><section><div class="kicker">We’d love to hear from you</div><h1>Let’s <em>talk</em><br>candle.</h1><p>Have a question about Fondue, want to chat about a gift, or just want to say hi? Send us a note and we’ll get back to you.</p><div class="contact-card"><div class="label">Drop us a line</div><a href="mailto:hello@fonduecandles.com">hello@fonduecandles.com ↗</a></div></section><section class="contact-details"><div class="detail-row"><span>For product questions</span><a href="mailto:hello@fonduecandles.com?subject=Candle%20question">hello@fonduecandles.com</a></div><div class="detail-row"><span>For stockists & collaborations</span><a href="mailto:hello@fonduecandles.com?subject=Stockist%20or%20collaboration">Let’s make something warm together ↗</a></div><div class="detail-row"><span>Our little philosophy</span><p>Small batches, thoughtful details, and a softer glow at home.</p></div></section></main>
-<footer class="footer"><div class="wrap"><div class="footer-top"><div><div class="label">Thanks for stopping by</div><h2>Stay a little<br><em>cozier.</em></h2></div><a class="button light" href="product.html">Shop the candle ↗</a></div><div class="footline"><span>© 2025 Fondue Candle Co.</span><span>Poured with care</span><div class="footlinks"><a href="index.html">Home</a><a href="product.html">Shop</a></div></div></div></footer><div class="cart-overlay" data-cart-overlay></div><aside class="cart-panel" data-cart-panel aria-label="Shopping cart" aria-hidden="true"><div class="cart-head"><h2>Your cart</h2><button class="cart-close" data-cart-close aria-label="Close cart">×</button></div><div class="cart-items" data-cart-items></div><div class="cart-bottom"><div class="cart-subtotal"><span>Subtotal</span><span data-cart-total>$0.00</span></div><a class="button checkout-button" data-checkout href="mailto:hello@fonduecandles.com">Continue by email ↗</a><p class="cart-note">Email us your order request and we’ll help with next steps. Shipping is arranged separately.</p></div></aside><script src="cart.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Contact Sweet Sips"><title>Contact — Sweet Sips</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="logo" href="index.html">Sweet Sips<span>.</span></a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="product.html">Shop</a><a class="active" href="contact.html">Contact</a></nav><button class="cart-trigger" data-cart-open>Cart <span data-cart-count>0</span></button></header>
+<main class="contact-main"><section><p class="eyebrow">We’d love to hear from you</p><h1>Let’s <em>talk</em><br>candle.</h1><p>Have a question about Sweet Sips, want to chat about a gift, or just want to say hi? Send us a note and we’ll get back to you.</p><div class="contact-card"><span class="eyebrow">Contact me</span><a href="mailto:misskelseyb@yahoo.com">misskelseyb@yahoo.com ↗</a></div><div class="contact-social"><p class="eyebrow">Connect with us</p><div class="contact-social-icons" role="group" aria-label="Sweet Sips social and contact icons"><a href="https://www.whatnot.com/user/kelseyb26" target="_blank" rel="noopener noreferrer" aria-label="Visit Sweet Sips on Whatnot"><img src="whatnot.png" alt="Whatnot" width="38" height="38" loading="lazy"></a><a href="https://wa.me/14056646966" target="_blank" rel="noopener noreferrer" aria-label="Message Sweet Sips on WhatsApp"><img src="whatsapp.png" alt="WhatsApp" width="38" height="38" loading="lazy"></a><a href="mailto:misskelseyb@yahoo.com" aria-label="Email Sweet Sips"><img src="yahoo.png" alt="Yahoo Mail" width="42" height="38" loading="lazy"></a></div></div></section>
+<section class="contact-form-wrap"><p class="eyebrow">Send a message</p><form class="contact-form" id="contact-form"><div class="form-field"><label for="contact-name">Name</label><input id="contact-name" name="name" type="text" autocomplete="name" required></div><div class="form-field"><label for="contact-email">Email</label><input id="contact-email" name="email" type="email" autocomplete="email" required></div><div class="form-field"><label for="contact-phone">Phone number <span>(optional)</span></label><input id="contact-phone" name="phone" type="tel" autocomplete="tel"></div><div class="form-field"><label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="5" required></textarea></div><button class="button" type="submit">Send <span>↗</span></button></form></section></main>
+<footer><div><p class="eyebrow">Stay cozy</p><h2>Feel the warmth of our delicious candles.</h2></div><a href="product.html">Shop the candle ↗</a><small>© 2025 Sweet Sips · Poured with care</small></footer>
+<div class="shade" data-cart-overlay></div><aside class="cart" data-cart-panel aria-label="Shopping cart" aria-hidden="true"><div class="cart-head"><h2>Your cart</h2><button class="close" data-cart-close aria-label="Close cart">×</button></div><div class="cart-items" data-cart-items></div><div class="cart-bottom"><p class="subtotal"><b>Subtotal</b><b data-cart-total>$0.00</b></p><div id="paypal-button-container"></div><p id="result-message" aria-live="polite"></p><small>Shipping is arranged separately.</small></div></aside>
+<script src="cart.js"></script><script>
+document.querySelector('#contact-form').addEventListener('submit', event => {
+  event.preventDefault();
+  const form = new FormData(event.currentTarget);
+  const lines = [
+    `Name: ${form.get('name')}`,
+    `Email: ${form.get('email')}`,
+    `Phone: ${form.get('phone') || 'Not provided'}`,
+    '',
+    'Message:',
+    form.get('message')
+  ];
+  const subject = encodeURIComponent(`Website message from ${form.get('name')}`);
+  const body = encodeURIComponent(lines.join('\n'));
+  window.location.href = `mailto:misskelseyb@yahoo.com?subject=${subject}&body=${body}`;
+});
+</script>
+<script src="app.js"></script>
+</body></html>
